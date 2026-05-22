@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Skizzor.Core</PackageId>
+    <Description>Source- and target-agnostic core for the Skizzor XAML to Razor transpiler: the abstract UI tree (IR) plus the parser, mapper and emitter abstractions and the transpile pipeline.</Description>
+    <Authors>Skizzor</Authors>
+    <PackageTags>xaml;razor;transpiler;wpf;avalonia;mudblazor;radzen;blazor</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>

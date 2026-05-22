@@ -1,0 +1,45 @@
+## .NET / C# build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+[Pp]ackages/
+!**/[Pp]ackages/build/
+project.lock.json
+project.fragment.lock.json
+
+## Test / coverage results
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coverlet.json
+coverage*.json
+coverage*.xml
+coverage*.info
+
+## MSBuild / build logs
+*.binlog
+msbuild.log
+*.tlog
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+## User-specific / generated
+*.user
+*.suo
+*.userprefs
+.vs/
+
+## OS files
+.DS_Store
+Thumbs.db

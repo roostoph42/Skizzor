@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>Skizzor.Avalonia</PackageId>
+    <Description>Avalonia (AXAML) front-end for the Skizzor XAML to Razor transpiler: parses Avalonia XAML into the Skizzor.Core abstract UI tree.</Description>
+    <Authors>Skizzor</Authors>
+    <PackageTags>xaml;axaml;avalonia;razor;transpiler;skizzor</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Skizzor.Core\Skizzor.Core.csproj" />
+  </ItemGroup>
+
+</Project>

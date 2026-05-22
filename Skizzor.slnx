@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Skizzor.Avalonia/Skizzor.Avalonia.csproj" />
+    <Project Path="src/Skizzor.Core/Skizzor.Core.csproj" />
+    <Project Path="src/Skizzor.Radzen/Skizzor.Radzen.csproj" />
+  </Folder>
+</Solution>
